@@ -1,0 +1,144 @@
+<body>
+<link rel="stylesheet" href="cs.css">
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Ayiset Collection</div>
+
+    <h1>Luxury Perfumes for Women</h1>
+<h2>Long-lasting fragrances</h2>
+<h3>Best sellers</h3>
+
+
+    <form class="search-bar">
+      <input type="text" placeholder="Search products, brands and categories" />
+    </form>
+
+    <div class="header-icons">
+      <span>Account</span>
+      🛒<span class="cart"> <small></small></span>
+    </div>
+  </header>
+
+  <!-- Featured Products -->
+  <section class="featured-products">
+    <div class="product-card">Gadgets</div>
+    <div class="product-card">Home appliance</div>
+    <div class="product-card">Funitures</div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h2>Shop by Category</h2>
+    <div class="category-grid">
+      <div class="category-card">Beauty Deals</div>
+      <div class="category-card">Computing</div>
+      <div class="category-card">Perfumes</div>
+      <div class="category-card">Bags</div>
+      <div class="category-card">Skincare</div>
+      <div class="category-card">Jewelry</div>
+    </div>
+  </section>
+
+  <div class="category-card">
+  <img src="clothe.jpg" alt="Perfumes category">
+  <p>Clothes</p>
+</div>
+
+
+  <!-- Sponsored Products -->
+  <section class="sponsored">
+    <h2>Sponsored Products</h2>
+   <div class="featured-card">
+  <img src="bags.jpg" alt="Luxury bag">
+  <p>Leather Bag</p>
+  <strong>₦45,000</strong>
+</div>
+
+<div class="product-gallery">
+  <img id="mainImage" src="bags.jpg" alt="Luxury leather bag">
+
+  <div class="thumbnails">
+    <img src="clothe.jpg" onclick="Luxer">
+    <img src="clot.jpg" onclick="Modern">
+    <img src="clothes.jpg" onclick="clasic">
+  </div>
+</div>
+
+  <section class="category-header">
+  <h1>Perfumes</h1>
+  <p>Long-lasting fragrances for every mood</p>
+</section>
+
+<section class="category-products">
+  <div class="product-card">
+   <img src="perfume.jpg" alt="Long lasting women perfume in Nigeria">
+
+   <img src="perfume.jpg"
+     loading="lazy"
+     class="lazy-img"
+     alt="Long lasting perfume">
+
+    <h3>Luxury Oud</h3>
+    <p class="price">₦18,500</p>
+  </div>
+</section>
+
+<section class="product-details">
+
+  <div class="product-image">
+    <img src="bags.jpg" width="150" height="100" loading="lazy" alt="Luxury women bag">
+
+  </div>
+
+  <div class="product-info">
+    <h1>Luxury Leather Bag</h1>
+    <p class="price">₦45,000</p>
+    <p class="stock">In stock</p>
+
+    <button class="add-cart">Add to Cart</button>
+    <button class="buy-now">Buy Now</button>
+
+    <div class="description">
+      <h3>Description</h3>
+      <p>Premium quality leather bag suitable for all occasions.</p>
+    </div>
+  </div>
+
+</section>
+
+<a href="https://wa.me/+2348131850055?text=Hello%20Ayiset%20Collection,%20I%20need%20help%20with%20my%20order"
+   class="whatsapp-float"
+   target="_blank">
+  💬
+</a>
+
+<script src="ja.js"></script>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+
+<button onclick="payWithPaystack()">Pay Now</button>
+
+<script>
+function payWithPaystack() {
+  PaystackPop.setup({
+    key: "pk_test_xxxxx",
+    email: "customer@email.com",
+    amount: 1850000,
+    currency: "NGN",
+    callback: function() {
+      alert("Payment Successful");
+    }
+  }).openIframe();
+}
+</script>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="bottom-nav">
+    <span>Home</span>
+    <span>Categories</span>
+    <span>Cart</span>
+    <span>Wishlist</span>
+    <span>Account</span>
+  </nav>
+
+</body>
